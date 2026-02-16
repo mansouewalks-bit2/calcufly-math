@@ -1,0 +1,12 @@
+{
+  "name": "calcufly-math",
+  "version": "1.0.0",
+  "description": "Math and statistics calculator functions - percentages, fractions, geometry, algebra, statistics, trigonometry. By CalcuFly.com",
+  "main": "index.js",
+  "keywords": ["math", "calculator", "statistics", "geometry", "algebra", "percentage", "fraction", "trigonometry", "area", "volume", "mean", "median", "standard-deviation", "quadratic", "gcd", "lcm"],
+  "author": "CalcuFly <contact@calcufly.com>",
+  "license": "MIT",
+  "homepage": "https://calcufly.com",
+  "repository": { "type": "git", "url": "https://github.com/mansouewalks-bit2/calcufly-math" },
+  "bugs": { "url": "https://github.com/mansouewalks-bit2/calcufly-math/issues" }
+}
